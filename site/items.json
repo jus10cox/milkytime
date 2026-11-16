@@ -1,5 +1,10 @@
 {
  "posts": {
+  "a-sunday-shortstack": {
+   "title": "A Sunday Shortstack",
+   "date": "2026-11-15",
+   "url": "https://milkytime.substack.com/p/a-sunday-shortstack"
+  },
   "the-october-review": {
    "title": "The October Review",
    "date": "2026-11-08",
@@ -1561,7 +1566,8 @@
    "note": "I layer it on and could slather it on all day.",
    "cat": "Beauty & self-care",
    "posts": [
-    "milf"
+    "milf",
+    "a-sunday-shortstack"
    ],
    "date": "2026-08-30",
    "img": "thumbs/119.webp"
@@ -1587,7 +1593,8 @@
    "note": "My tint and blush; buy the mini since the oils can turn.",
    "cat": "Beauty & self-care",
    "posts": [
-    "milf"
+    "milf",
+    "a-sunday-shortstack"
    ],
    "date": "2026-08-30",
    "img": "thumbs/121.webp"
@@ -7127,6 +7134,222 @@
    ],
    "date": "2026-11-08",
    "img": "thumbs/558.webp"
+  },
+  {
+   "id": 559,
+   "name": "Buck Mason Pima Boxy Crew",
+   "href": "https://go.shopmy.us/p-103190719",
+   "alt": null,
+   "note": "My GOAT tee; finally one that works with a big chest and short torso, and I'm buying every color.",
+   "cat": "Mom style",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 560,
+   "name": "Common Era Fertility and Childbirth Amulet",
+   "href": "https://go.shopmy.us/p-105206817",
+   "alt": null,
+   "note": "A little talisman I'm gifting myself while I go through IVF again; vermeil, not brass.",
+   "cat": "Mom style",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 561,
+   "name": "Ossa Orbit Wristlet & Phone Case",
+   "href": "https://go.shopmy.us/p-103448996",
+   "alt": null,
+   "note": "I've used it for over a year and never gotten more compliments; my toddler wears it as a purse.",
+   "cat": "Mom style",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 562,
+   "name": "Slice Safety Cutter",
+   "href": "https://link.amazon/B08qbv8a7",
+   "alt": null,
+   "note": "Save your scissors! I love how minimal and easy it is, and less terrifying than a box cutter.",
+   "cat": "Home & gifts",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 563,
+   "name": "Minimalist Box Cutter",
+   "href": "https://link.amazon/B0f5K8kOo",
+   "alt": null,
+   "note": "My pick for opening packages so my scissors stay immaculate.",
+   "cat": "Home & gifts",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 564,
+   "name": "Smallable Vibes Pouffe",
+   "href": "https://go.shopmy.us/p-105207857",
+   "alt": null,
+   "note": "One of our two top contenders for a little chair of my daughter's own.",
+   "cat": "Sleep & nursery",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 565,
+   "name": "House of Noa Finley Play Chair",
+   "href": "https://go.shopmy.us/p-105208648",
+   "alt": null,
+   "note": "We're leaning toward this one for my daughter; I love the structure and the price.",
+   "cat": "Sleep & nursery",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 566,
+   "name": "Susan Alexandra Cigg Barrette",
+   "href": "https://go.shopmy.us/p-105229964",
+   "alt": null,
+   "note": "An ode to my old bad habits; I find this little ciggy barrette irresistible.",
+   "cat": "Mom style",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 567,
+   "name": "Kent High-Waisted Cotton Underwear",
+   "href": "https://go.shopmy.us/p-105474323",
+   "alt": null,
+   "note": "I sleep in these to give my c-section scar a breathable break from compression undies.",
+   "cat": "Birth & postpartum",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 568,
+   "name": "Kent Organic Cotton French Cut Underwear",
+   "href": "https://www.wearkent.com/products/organic-cotton-french-cut-underwear?variant=52614428852507",
+   "alt": null,
+   "note": "I also love their 100% cotton French cut undies.",
+   "cat": "Mom style",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 569,
+   "name": "Kent Sleep Set",
+   "href": "https://go.shopmy.us/p-105475547",
+   "alt": null,
+   "note": "Makes me feel like a cross between a luxe spa and a chic asylum.",
+   "cat": "Mom style",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 570,
+   "name": "YISE Your Favorite Ex Cleansing Pads",
+   "href": "https://go.shopmy.us/p-105493465",
+   "alt": null,
+   "note": "I use these exfoliating pads every other night; they've sloughed off the dull and brought back my glow.",
+   "cat": "Beauty & self-care",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 571,
+   "name": "Rodan + Fields Total RF Ultimate Skin Recovery Serum",
+   "href": "https://go.shopmy.us/p-105494682",
+   "alt": null,
+   "note": "The powerful serum in my new nightly routine; so far it's looking promising.",
+   "cat": "Beauty & self-care",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 572,
+   "name": "Sunday Riley Luna Sleeping Night Oil",
+   "href": "https://go.shopmy.us/p-105495228",
+   "alt": null,
+   "note": "I seal my routine with a few drops; one bottle lasts me 2 to 3 months.",
+   "cat": "Beauty & self-care",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 573,
+   "name": "The Ordinary Serums",
+   "href": "https://go.shopmy.us/p-105582965",
+   "alt": null,
+   "note": "My default skin serums when I'm feeling lazy and thrifty.",
+   "cat": "Beauty & self-care",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 574,
+   "name": "Chan Luu Techno Taffeta Barrel Pant",
+   "href": "https://go.shopmy.us/p-105571566",
+   "alt": null,
+   "note": "I wish they were silk, but these pants are SO good and I know I'd wear them like crazy.",
+   "cat": "Mom style",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 575,
+   "name": "Biom Refillable Wipes Canister",
+   "href": "https://go.shopmy.us/p-105575328",
+   "alt": null,
+   "note": "I finally got it; the magnetic lid is so satisfying and it ditches the disposable plastic tub.",
+   "cat": "Home & gifts",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
+  },
+  {
+   "id": 576,
+   "name": "Biom Assorted Wipe Refills",
+   "href": "https://go.shopmy.us/p-105575612",
+   "alt": null,
+   "note": "Plastic-free wipes without toxic ingredients, so no snail trail of chemicals near my girl's table.",
+   "cat": "Home & gifts",
+   "posts": [
+    "a-sunday-shortstack"
+   ],
+   "date": "2026-11-15"
   }
  ]
 }
