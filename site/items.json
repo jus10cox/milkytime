@@ -89,6 +89,11 @@
    "title": "Best of Black Friday (November), so far...",
    "date": "2026-11-22",
    "url": "https://milkytime.substack.com/p/best-of-black-friday-november-so"
+  },
+  "making-the-best-of-a-sea-of-discounts": {
+   "title": "Making the most of a sea of discounts",
+   "date": "2026-11-29",
+   "url": "https://milkytime.substack.com/p/making-the-best-of-a-sea-of-discounts"
   }
  },
  "items": [
@@ -7381,7 +7386,8 @@
    "note": "Catbird uses actual solid gold and its prices are very fair; this pendant is a standout.",
    "cat": "Mom style",
    "posts": [
-    "best-of-black-friday-november-so"
+    "best-of-black-friday-november-so",
+    "making-the-best-of-a-sea-of-discounts"
    ],
    "date": "2026-11-22"
   },
@@ -7393,7 +7399,8 @@
    "note": "Engravable with a single letter; one of my Catbird standouts.",
    "cat": "Mom style",
    "posts": [
-    "best-of-black-friday-november-so"
+    "best-of-black-friday-november-so",
+    "making-the-best-of-a-sea-of-discounts"
    ],
    "date": "2026-11-22",
    "img": "thumbs/578.webp"
@@ -7406,7 +7413,8 @@
    "note": "The bigger signet, engravable with a single letter.",
    "cat": "Mom style",
    "posts": [
-    "best-of-black-friday-november-so"
+    "best-of-black-friday-november-so",
+    "making-the-best-of-a-sea-of-discounts"
    ],
    "date": "2026-11-22",
    "img": "thumbs/579.webp"
@@ -7419,7 +7427,8 @@
    "note": "Another Catbird standout; I consider Catbird the best place to buy jewelry.",
    "cat": "Mom style",
    "posts": [
-    "best-of-black-friday-november-so"
+    "best-of-black-friday-november-so",
+    "making-the-best-of-a-sea-of-discounts"
    ],
    "date": "2026-11-22",
    "img": "thumbs/580.webp"
@@ -7496,7 +7505,8 @@
    "note": "If you've read my newsletter, you know how I feel about Jones Road and this foundation in particular.",
    "cat": "Beauty & self-care",
    "posts": [
-    "best-of-black-friday-november-so"
+    "best-of-black-friday-november-so",
+    "making-the-best-of-a-sea-of-discounts"
    ],
    "date": "2026-11-22"
   },
@@ -7508,7 +7518,8 @@
    "note": "The perfect ride-along for my bag.",
    "cat": "Beauty & self-care",
    "posts": [
-    "best-of-black-friday-november-so"
+    "best-of-black-friday-november-so",
+    "making-the-best-of-a-sea-of-discounts"
    ],
    "date": "2026-11-22",
    "img": "thumbs/587.webp"
@@ -7521,7 +7532,8 @@
    "note": "Taupe is my personal go-to for daily wear.",
    "cat": "Beauty & self-care",
    "posts": [
-    "best-of-black-friday-november-so"
+    "best-of-black-friday-november-so",
+    "making-the-best-of-a-sea-of-discounts"
    ],
    "date": "2026-11-22",
    "img": "thumbs/588.webp"
@@ -7534,7 +7546,8 @@
    "note": "The metal applicator is everything; I love Sheer Berry.",
    "cat": "Beauty & self-care",
    "posts": [
-    "best-of-black-friday-november-so"
+    "best-of-black-friday-november-so",
+    "making-the-best-of-a-sea-of-discounts"
    ],
    "date": "2026-11-22",
    "img": "thumbs/589.webp"
@@ -8091,6 +8104,810 @@
    ],
    "date": "2026-11-22",
    "img": "thumbs/632.webp"
+  },
+  {
+   "id": 633,
+   "name": "Lowe's Appliance Sale",
+   "href": "https://go.shopmy.us/p-112811687",
+   "alt": null,
+   "note": "We replaced every appliance in our kitchen on a holiday sale for just under $2K; up to 50% off fridges, washers, dryers and dishwashers.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 634,
+   "name": "Best Buy Major Appliances",
+   "href": "https://go.shopmy.us/p-112816633",
+   "alt": null,
+   "note": "A similar appliance deal on LG, GE, Whirlpool, KitchenAid and Frigidaire.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 635,
+   "name": "KitchenAid 5.5-Qt Bowl-Lift Stand Mixer",
+   "href": "https://link.amazon/B05T9Frw4",
+   "alt": null,
+   "note": "$299 down from $499; a small appliance worth grabbing on sale.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 636,
+   "name": "KitchenAid Artisan Stand Mixer 5-Qt",
+   "href": "https://go.shopmy.us/p-112823970",
+   "alt": null,
+   "note": "The classic stand mixer, $349 down from $499.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 637,
+   "name": "Vitamix 5200 Professional-Grade Blender (64 oz)",
+   "href": "https://link.amazon/B09T8V9P9",
+   "alt": null,
+   "note": "$299 down from $499; one of my small-appliance picks.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 638,
+   "name": "Dyson V15 Detect Absolute Cordless Vacuum + Car Cleaning Kit",
+   "href": "https://go.shopmy.us/p-112829042",
+   "alt": null,
+   "note": "The car cleaning kit add-on gets me with this one, for all of those ground-in crackers.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 639,
+   "name": "Dyson V9 Motorbar Cordless Vacuum",
+   "href": "https://go.shopmy.us/p-112832875",
+   "alt": null,
+   "note": "A lightweight cordless vacuum, $270 down from $600.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 640,
+   "name": "Parachute Home Sale",
+   "href": "https://go.shopmy.us/p-112848763",
+   "alt": null,
+   "note": "I like to buy a new set of sheets every year, and Parachute's sale is where I start.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 641,
+   "name": "Parachute Linen Sheet Set in Dove",
+   "href": "https://go.shopmy.us/p-112847337",
+   "alt": null,
+   "note": "One of my picks from Parachute's sale; we spend a third of each day in bed, so it's quite a bargain.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 642,
+   "name": "Parachute Plush Organic Towels",
+   "href": "https://go.shopmy.us/p-112841732",
+   "alt": null,
+   "note": "One of my picks from Parachute's sale.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 643,
+   "name": "Parachute 2+2 Organic Resort Stripe Bath Bundle",
+   "href": "https://go.shopmy.us/p-112842470",
+   "alt": null,
+   "note": "One of my picks from Parachute's sale.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 644,
+   "name": "Parachute Linen Bundle (Duvet + Pillowcases)",
+   "href": "https://go.shopmy.us/p-112850098",
+   "alt": null,
+   "note": "I like a new duvet cover every other year; this bundle has the pillowcases too.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 645,
+   "name": "Coyuchi Organic Waffle Kitchen Towels",
+   "href": "https://go.shopmy.us/p-112853045",
+   "alt": null,
+   "note": "One of my picks from Coyuchi's sale.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 646,
+   "name": "Coyuchi Temescal Organic Towels",
+   "href": "https://go.shopmy.us/p-112855299",
+   "alt": null,
+   "note": "One of my picks from Coyuchi's sale.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 647,
+   "name": "Coyuchi Selene Organic Silk Long Sleeve Pajama Set",
+   "href": "https://go.shopmy.us/p-112856636",
+   "alt": null,
+   "note": "Alllll of the silk PJs; these would make such a special gift.",
+   "cat": "Mom style",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 648,
+   "name": "Coyuchi Selene Organic Silk Dress",
+   "href": "https://go.shopmy.us/p-112857772",
+   "alt": null,
+   "note": "From the silk PJ collection I love; such a special gift.",
+   "cat": "Mom style",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 649,
+   "name": "Coyuchi Selene Organic Silk Robe",
+   "href": "https://go.shopmy.us/p-112858400",
+   "alt": null,
+   "note": "From the silk PJ collection I love; such a special gift.",
+   "cat": "Mom style",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 650,
+   "name": "Brooklinen Bedding Bundles",
+   "href": "https://go.shopmy.us/p-112851678",
+   "alt": null,
+   "note": "Also worth checking out when I'm refreshing my bed.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 651,
+   "name": "Company Store Company Cotton Spectrum Bath Sheet",
+   "href": "https://go.shopmy.us/p-112840076",
+   "alt": null,
+   "note": "Also worth checking out for towels.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 652,
+   "name": "Staub La Cocotte 4-Qt Round Dutch Oven",
+   "href": "https://go.shopmy.us/p-112896424",
+   "alt": null,
+   "note": "Good tools are the secret to actually enjoying food prep.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 653,
+   "name": "Le Creuset Signature Deep Round Dutch Oven",
+   "href": "https://go.shopmy.us/p-112899233",
+   "alt": null,
+   "note": "Since getting our Le Creuset mainstays, I've made more beans, roast chickens and soups than ever.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 654,
+   "name": "All-Clad D3 Stainless Steel 7-Piece Cookware Set",
+   "href": "https://go.shopmy.us/p-112900567",
+   "alt": null,
+   "note": "Good tools are the secret to actually enjoying food prep.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 655,
+   "name": "Made In Knife Set",
+   "href": "https://go.shopmy.us/p-112905166",
+   "alt": null,
+   "note": "One of my cookware and knife picks.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 656,
+   "name": "Misen 5-Piece Knife Set",
+   "href": "https://go.shopmy.us/p-112906075",
+   "alt": null,
+   "note": "One of my cookware and knife picks.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 657,
+   "name": "Misen Everything Set",
+   "href": "https://go.shopmy.us/p-112874916",
+   "alt": null,
+   "note": "For anyone starting over or ready to hit reset on their kitchen.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 658,
+   "name": "East Fork",
+   "href": "https://go.shopmy.us/p-112893387",
+   "alt": null,
+   "note": "The beloved ceramics and home goods brand.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 659,
+   "name": "East Fork Etched Thistle Tumblers",
+   "href": "https://go.shopmy.us/p-112886440",
+   "alt": null,
+   "note": "One of my East Fork picks.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 660,
+   "name": "East Fork Splattered Enamel Baking Dish Nesting Set",
+   "href": "https://go.shopmy.us/p-112890259",
+   "alt": null,
+   "note": "One of my East Fork picks.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 661,
+   "name": "Hawkins New York Essential Dinner Plate, Set of 4",
+   "href": "https://go.shopmy.us/p-112893020",
+   "alt": null,
+   "note": "One of my Hawkins New York picks.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 662,
+   "name": "Hawkins New York Celestial Tablecloth",
+   "href": "https://go.shopmy.us/p-112894717",
+   "alt": null,
+   "note": "One of my Hawkins New York picks.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 663,
+   "name": "Storq",
+   "href": "https://go.shopmy.us/p-112909985",
+   "alt": null,
+   "note": "Maternity basics I reach for; 30% off everything right now.",
+   "cat": "Pregnancy & maternity",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 664,
+   "name": "Wildbird Baby Carriers",
+   "href": "https://go.shopmy.us/p-112907700",
+   "alt": null,
+   "note": "The best of the many carriers I tried.",
+   "cat": "On the go",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 665,
+   "name": "Wildbird Damson Aerial Carrier",
+   "href": "https://go.shopmy.us/p-112908168",
+   "alt": null,
+   "note": "My personal favorite Wildbird carrier.",
+   "cat": "On the go",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 666,
+   "name": "Nuna PIPA RX Car Seat & Base",
+   "href": "https://go.shopmy.us/p-112913276",
+   "alt": null,
+   "note": "An infant car seat that snaps into the Nuna TRVL stroller.",
+   "cat": "On the go",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 667,
+   "name": "Nuna TRVL LX Compact Stroller",
+   "href": "https://go.shopmy.us/p-112913867",
+   "alt": null,
+   "note": "A compact stroller; the PIPA RX car seat snaps right into it.",
+   "cat": "On the go",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 668,
+   "name": "Stokke Baby Gear",
+   "href": "https://go.shopmy.us/p-112914628",
+   "alt": null,
+   "note": "Stokke's bestselling baby gear, often on individual markdown.",
+   "cat": "On the go",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 669,
+   "name": "Washable Wool Body Pillow",
+   "href": "https://go.shopmy.us/p-112862216",
+   "alt": null,
+   "note": "A wool pregnancy pillow, free of polyester fill.",
+   "cat": "Pregnancy & maternity",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 670,
+   "name": "Ritual Prenatal Vitamins",
+   "href": "https://go.shopmy.us/p-112867089",
+   "alt": null,
+   "note": "One of the prenatals I'd look at.",
+   "cat": "Pregnancy & maternity",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 671,
+   "name": "Perelel Prenatal Vitamins",
+   "href": "https://go.shopmy.us/p-112867908",
+   "alt": null,
+   "note": "One of the prenatals I'd look at.",
+   "cat": "Pregnancy & maternity",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 672,
+   "name": "FullWell Prenatal Vitamins",
+   "href": "https://go.shopmy.us/p-112868560",
+   "alt": null,
+   "note": "One of the prenatals I'd look at.",
+   "cat": "Pregnancy & maternity",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 673,
+   "name": "Hatch Maternity Clothing",
+   "href": "https://go.shopmy.us/p-112911386",
+   "alt": null,
+   "note": "A favorite maternity brand.",
+   "cat": "Pregnancy & maternity",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 674,
+   "name": "Bumpsuit Maternity Clothing",
+   "href": "https://go.shopmy.us/p-112912028",
+   "alt": null,
+   "note": "Maternity clothing I'd shop on sale.",
+   "cat": "Pregnancy & maternity",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 675,
+   "name": "Bodily Intimates",
+   "href": "https://go.shopmy.us/p-112872044",
+   "alt": null,
+   "note": "Pregnancy and postpartum undies and bras.",
+   "cat": "Birth & postpartum",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 676,
+   "name": "Kindred Bravely",
+   "href": "https://go.shopmy.us/p-112909066",
+   "alt": null,
+   "note": "Pregnancy and postpartum clothing, undies and bras.",
+   "cat": "Feeding",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 677,
+   "name": "Big Night",
+   "href": "https://go.shopmy.us/p-112915867",
+   "alt": null,
+   "note": "The best kitchen, cooking, charming housewares and gifts; I LOVE THIS STORE!",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 678,
+   "name": "Big Night Coral Beach Cutlery Set",
+   "href": "https://go.shopmy.us/p-112917010",
+   "alt": null,
+   "note": "One of my Big Night picks.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 679,
+   "name": "Big Night Farmer's Market Cutlery",
+   "href": "https://go.shopmy.us/p-112917805",
+   "alt": null,
+   "note": "One of my Big Night picks.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 680,
+   "name": "Big Night Line Drawing Napkins",
+   "href": "https://go.shopmy.us/p-112916702",
+   "alt": null,
+   "note": "One of my Big Night picks.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 681,
+   "name": "Big Night Glass Salt Bowl",
+   "href": "https://go.shopmy.us/p-112917472",
+   "alt": null,
+   "note": "One of my Big Night picks.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 682,
+   "name": "Big Night Glass Crackle Vase",
+   "href": "https://go.shopmy.us/p-112918139",
+   "alt": null,
+   "note": "One of my Big Night picks.",
+   "cat": "Home & gifts",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 683,
+   "name": "Flamingo Estate",
+   "href": "https://go.shopmy.us/p-112924923",
+   "alt": null,
+   "note": "There's no way to go wrong with anything from this brand.",
+   "cat": "Beauty & self-care",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 684,
+   "name": "Catbird",
+   "href": "https://go.shopmy.us/p-109012992",
+   "alt": null,
+   "note": "Solid gold at very fair prices; I consider Catbird the best place to buy jewelry.",
+   "cat": "Mom style",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 685,
+   "name": "Violette_FR",
+   "href": "https://go.shopmy.us/p-112920705",
+   "alt": null,
+   "note": "A gorgeous, innovative, easy-to-wear makeup brand with a certain je ne sais quoi.",
+   "cat": "Beauty & self-care",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 686,
+   "name": "Violette_FR Bisou Balm",
+   "href": "https://go.shopmy.us/p-112922785",
+   "alt": null,
+   "note": "One of my Violette_FR picks.",
+   "cat": "Beauty & self-care",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 687,
+   "name": "Violette_FR Lune Liner",
+   "href": "https://go.shopmy.us/p-112923198",
+   "alt": null,
+   "note": "One of my Violette_FR picks.",
+   "cat": "Beauty & self-care",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 688,
+   "name": "Violette_FR Bisou Jelly",
+   "href": "https://go.shopmy.us/p-112923654",
+   "alt": null,
+   "note": "One of my Violette_FR picks.",
+   "cat": "Beauty & self-care",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 689,
+   "name": "Le Bon Shoppe at ban.do",
+   "href": "https://go.shopmy.us/p-112926897",
+   "alt": null,
+   "note": "I usually have to hunt and peck to find this brand discounted.",
+   "cat": "Mom style",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 690,
+   "name": "Le Bon Shoppe Balloon Pants (ban.do)",
+   "href": "https://go.shopmy.us/p-112928475",
+   "alt": null,
+   "note": "My all-time fav; I will be stocking up.",
+   "cat": "Mom style",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 691,
+   "name": "Le Bon Shoppe Mohair Veil Socks",
+   "href": "https://go.shopmy.us/p-112930498",
+   "alt": null,
+   "note": "One of my Le Bon Shoppe favs.",
+   "cat": "Mom style",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 692,
+   "name": "Le Bon Shoppe Her Dress",
+   "href": "https://go.shopmy.us/p-112930888",
+   "alt": null,
+   "note": "One of my Le Bon Shoppe favs.",
+   "cat": "Mom style",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 693,
+   "name": "Banana Republic",
+   "href": "https://go.shopmy.us/p-112934254",
+   "alt": null,
+   "note": "40% off full-priced items right now.",
+   "cat": "Mom style",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 694,
+   "name": "Banana Republic Cashmere",
+   "href": "https://go.shopmy.us/p-113029795",
+   "alt": null,
+   "note": "Don't sleep on the cashmere; it's often excluded from their promos.",
+   "cat": "Mom style",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 695,
+   "name": "Alex Mill",
+   "href": "https://go.shopmy.us/p-113029240",
+   "alt": null,
+   "note": "I LOVE this brand, namely their sweaters.",
+   "cat": "Mom style",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 696,
+   "name": "Alex Mill Taylor Cardigan in Cotton Cashmere",
+   "href": "https://go.shopmy.us/p-113032694",
+   "alt": null,
+   "note": "I have worn this one every week since buying it.",
+   "cat": "Mom style",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 697,
+   "name": "Alex Mill Scout Cardigan in Cotton Rib",
+   "href": "https://go.shopmy.us/p-113033041",
+   "alt": null,
+   "note": "The top of the perfect lounge set.",
+   "cat": "Mom style",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 698,
+   "name": "Alex Mill Scout Pull On Pant in Cotton Rib",
+   "href": "https://go.shopmy.us/p-113033192",
+   "alt": null,
+   "note": "The pants of the perfect lounge set.",
+   "cat": "Mom style",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
+  },
+  {
+   "id": 699,
+   "name": "Alex Mill Elizabeth Cardigan in Washed Cashmere",
+   "href": "https://go.shopmy.us/p-113033885",
+   "alt": null,
+   "note": "The sale price is so good it makes me wish I'd waited to buy it.",
+   "cat": "Mom style",
+   "posts": [
+    "making-the-best-of-a-sea-of-discounts"
+   ],
+   "date": "2026-11-29"
   }
  ]
 }
