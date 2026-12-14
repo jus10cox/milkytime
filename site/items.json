@@ -99,6 +99,11 @@
    "title": "Making the most of a sea of discounts",
    "date": "2026-11-29",
    "url": "https://milkytime.substack.com/p/making-the-best-of-a-sea-of-discounts"
+  },
+  "your-favorite-things": {
+   "title": "Your Favorite Things",
+   "date": "2026-12-13",
+   "url": "https://milkytime.substack.com/p/your-favorite-things"
   }
  },
  "items": [
@@ -237,7 +242,8 @@
    "note": "\"I will never have enough dresses like this.\"",
    "cat": "Mom style",
    "posts": [
-    "small-joy"
+    "small-joy",
+    "your-favorite-things"
    ],
    "date": "2026-10-19",
    "img": "thumbs/11.webp"
@@ -377,7 +383,8 @@
    "note": "Delft tiles with a Jane Austen theme.",
    "cat": "Sleep & nursery",
    "posts": [
-    "tangled-up-in-powder-blue"
+    "tangled-up-in-powder-blue",
+    "your-favorite-things"
    ],
    "date": "2026-10-11"
   },
@@ -1158,7 +1165,8 @@
    "note": "My tried-and-true moisturizer and base scent after every shower.",
    "cat": "Beauty & self-care",
    "posts": [
-    "the-september-review"
+    "the-september-review",
+    "your-favorite-things"
    ],
    "date": "2026-10-04",
    "img": "thumbs/84.webp"
@@ -1569,7 +1577,8 @@
    "note": "The first makeup I've repurchased in years.",
    "cat": "Beauty & self-care",
    "posts": [
-    "milf"
+    "milf",
+    "your-favorite-things"
    ],
    "date": "2026-08-30"
   },
@@ -1582,7 +1591,8 @@
    "cat": "Beauty & self-care",
    "posts": [
     "milf",
-    "a-sunday-shortstack"
+    "a-sunday-shortstack",
+    "your-favorite-things"
    ],
    "date": "2026-08-30",
    "img": "thumbs/119.webp"
@@ -1595,7 +1605,8 @@
    "note": "A less creamy option if the foundation feels heavy.",
    "cat": "Beauty & self-care",
    "posts": [
-    "milf"
+    "milf",
+    "your-favorite-things"
    ],
    "date": "2026-08-30",
    "img": "thumbs/120.webp"
@@ -1609,7 +1620,8 @@
    "cat": "Beauty & self-care",
    "posts": [
     "milf",
-    "a-sunday-shortstack"
+    "a-sunday-shortstack",
+    "your-favorite-things"
    ],
    "date": "2026-08-30",
    "img": "thumbs/121.webp"
@@ -1622,7 +1634,8 @@
    "note": "Part of my daily Jones Road routine.",
    "cat": "Beauty & self-care",
    "posts": [
-    "milf"
+    "milf",
+    "your-favorite-things"
    ],
    "date": "2026-08-30",
    "img": "thumbs/122.webp"
@@ -1687,7 +1700,8 @@
    "note": "My stylist's pick that changed my hair; worth every penny.",
    "cat": "Beauty & self-care",
    "posts": [
-    "milf"
+    "milf",
+    "your-favorite-things"
    ],
    "date": "2026-08-30",
    "img": "thumbs/127.webp"
@@ -6643,7 +6657,8 @@
    "note": "THE STUFF never stops needing a place; I love the powder paired with red or blue and green.",
    "cat": "Home & gifts",
    "posts": [
-    "brushed-cashmere-chic-storage-and"
+    "brushed-cashmere-chic-storage-and",
+    "your-favorite-things"
    ],
    "date": "2026-10-25"
   },
@@ -6656,7 +6671,8 @@
    "cat": "Home & gifts",
    "posts": [
     "brushed-cashmere-chic-storage-and",
-    "the-october-review"
+    "the-october-review",
+    "your-favorite-things"
    ],
    "date": "2026-10-25"
   },
@@ -6668,7 +6684,8 @@
    "note": "I'd do dusty blue, powder and dark green as a set.",
    "cat": "Home & gifts",
    "posts": [
-    "brushed-cashmere-chic-storage-and"
+    "brushed-cashmere-chic-storage-and",
+    "your-favorite-things"
    ],
    "date": "2026-10-25"
   },
@@ -6680,7 +6697,8 @@
    "note": "Part of my dream dusty blue, powder and dark green set.",
    "cat": "Home & gifts",
    "posts": [
-    "brushed-cashmere-chic-storage-and"
+    "brushed-cashmere-chic-storage-and",
+    "your-favorite-things"
    ],
    "date": "2026-10-25"
   },
@@ -7160,7 +7178,8 @@
    "note": "My GOAT tee; finally one that works with a big chest and short torso, and I'm buying every color.",
    "cat": "Mom style",
    "posts": [
-    "a-sunday-shortstack"
+    "a-sunday-shortstack",
+    "your-favorite-things"
    ],
    "date": "2026-11-15",
    "img": "thumbs/559.webp"
@@ -8833,7 +8852,8 @@
    "note": "I usually have to hunt and peck to find this brand discounted.",
    "cat": "Mom style",
    "posts": [
-    "making-the-best-of-a-sea-of-discounts"
+    "making-the-best-of-a-sea-of-discounts",
+    "your-favorite-things"
    ],
    "date": "2026-11-29",
    "img": "thumbs/689.webp"
@@ -9563,6 +9583,66 @@
    ],
    "date": "2026-12-06",
    "img": "thumbs/746.webp"
+  },
+  {
+   "id": 747,
+   "name": "AKT The Discovery Set",
+   "href": "https://go.shopmy.us/p-119466681",
+   "alt": null,
+   "note": "This brand reset the bar on natural deodorant for me; I stash the minis in my purse or diaper bag.",
+   "cat": "Beauty & self-care",
+   "posts": [
+    "your-favorite-things"
+   ],
+   "date": "2026-12-13"
+  },
+  {
+   "id": 748,
+   "name": "Alex Mill Taylor Cardigan in Cotton Cashmere",
+   "href": "https://go.shopmy.us/p-119468814",
+   "alt": null,
+   "note": "I've worn it at least twice a week since I got it; I love that I can wear it unbuttoned.",
+   "cat": "Mom style",
+   "posts": [
+    "your-favorite-things"
+   ],
+   "date": "2026-12-13"
+  },
+  {
+   "id": 749,
+   "name": "HAY Recycled Colour Crate",
+   "href": "https://go.shopmy.us/p-96021608",
+   "alt": null,
+   "note": "An ongoing collection at our house, because THE STUFF never stops coming and needs a place.",
+   "cat": "Home & gifts",
+   "posts": [
+    "your-favorite-things"
+   ],
+   "date": "2026-12-13"
+  },
+  {
+   "id": 750,
+   "name": "Le Bon Shoppe Parachute Pants",
+   "href": "https://go.shopmy.us/p-119492936",
+   "alt": null,
+   "note": "My favorite out-in-the-world pants in my postpartum life.",
+   "cat": "Mom style",
+   "posts": [
+    "your-favorite-things"
+   ],
+   "date": "2026-12-13"
+  },
+  {
+   "id": 751,
+   "name": "Le Bon Shoppe tops",
+   "href": "https://go.shopmy.us/p-119493164",
+   "alt": null,
+   "note": "The weight of their tops is so satisfying.",
+   "cat": "Mom style",
+   "posts": [
+    "your-favorite-things"
+   ],
+   "date": "2026-12-13"
   }
  ]
 }
