@@ -9594,7 +9594,8 @@
    "posts": [
     "your-favorite-things"
    ],
-   "date": "2026-12-13"
+   "date": "2026-12-13",
+   "img": "thumbs/747.webp"
   },
   {
    "id": 748,
@@ -9606,7 +9607,8 @@
    "posts": [
     "your-favorite-things"
    ],
-   "date": "2026-12-13"
+   "date": "2026-12-13",
+   "img": "thumbs/748.webp"
   },
   {
    "id": 749,
@@ -9630,7 +9632,8 @@
    "posts": [
     "your-favorite-things"
    ],
-   "date": "2026-12-13"
+   "date": "2026-12-13",
+   "img": "thumbs/750.webp"
   },
   {
    "id": 751,
@@ -9642,7 +9645,8 @@
    "posts": [
     "your-favorite-things"
    ],
-   "date": "2026-12-13"
+   "date": "2026-12-13",
+   "img": "thumbs/751.webp"
   }
  ]
 }
